@@ -220,6 +220,7 @@ if __name__ == "__main__":
         ("payload.responseStatus", "bigint", "response_status", "bigint"),
         ("payload.oauthClientId", "string", "oauth_client_id", "string"),
         ("payload.basicAuthUsername", "string", "basic_auth_username", "string"),
-        ("payload.authenticationMethod", "string", "auth_method", "string")
+        ("payload.authenticationMethod", "string", "auth_method", "string"),
+        ("payload.impersonatingUserId", "bigint", "impersonating_user_id", "bigint")
     ]
     process_access_records = ProcessAccessRecords(mapping_list, PARTITION_KEY)
